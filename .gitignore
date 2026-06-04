@@ -39,3 +39,15 @@ ridehub-backend.err
 
 ### Generated modernization reports ###
 .github/modernize/
+
+# Frontend / Node
+RideHub-Frontend-main/node_modules/
+RideHub-Frontend-main/.env
+RideHub-Frontend-main/build/
+RideHub-Frontend-main/.parcel-cache/
+RideHub-Frontend-main/dist/
+RideHub-Frontend-main/.cache/
+RideHub-Frontend-main/npm-debug.log*
+RideHub-Frontend-main/yarn-debug.log*
+RideHub-Frontend-main/yarn-error.log*
+RideHub-Frontend-main/.pnp.*
